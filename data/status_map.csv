@@ -1,0 +1,4 @@
+entity,legacy_status,target_status
+candidates,Available,Ready
+job_orders,Unfilled,Open
+placements,Working,Active

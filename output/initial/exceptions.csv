@@ -1,0 +1,2 @@
+entity,id,code,expected_branch,target_branch,expected_value,observed_value,affected_branches
+placements,P-0042,branch_mismatch,IND,AKR,IND,AKR,"AKR, IND"

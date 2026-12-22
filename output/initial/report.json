@@ -1,0 +1,49 @@
+{
+  "controls": [
+    {
+      "entity": "candidates",
+      "legacy_rows": 100,
+      "target_rows": 100
+    },
+    {
+      "entity": "job_orders",
+      "legacy_rows": 10,
+      "target_rows": 10
+    },
+    {
+      "entity": "placements",
+      "legacy_rows": 100,
+      "target_rows": 100
+    }
+  ],
+  "branches": [
+    {
+      "branch": "AKR",
+      "branch_name": "Akron",
+      "legacy_placements": 40,
+      "target_placements": 41,
+      "exceptions": 1,
+      "decision": "Hold"
+    },
+    {
+      "branch": "IND",
+      "branch_name": "Independence",
+      "legacy_placements": 60,
+      "target_placements": 59,
+      "exceptions": 1,
+      "decision": "Hold"
+    }
+  ],
+  "issues": [
+    {
+      "entity": "placements",
+      "id": "P-0042",
+      "code": "branch_mismatch",
+      "expected_branch": "IND",
+      "target_branch": "AKR",
+      "expected_value": "IND",
+      "observed_value": "AKR",
+      "affected_branches": "AKR, IND"
+    }
+  ]
+}

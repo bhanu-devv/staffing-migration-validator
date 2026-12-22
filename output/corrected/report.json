@@ -1,0 +1,38 @@
+{
+  "controls": [
+    {
+      "entity": "candidates",
+      "legacy_rows": 100,
+      "target_rows": 100
+    },
+    {
+      "entity": "job_orders",
+      "legacy_rows": 10,
+      "target_rows": 10
+    },
+    {
+      "entity": "placements",
+      "legacy_rows": 100,
+      "target_rows": 100
+    }
+  ],
+  "branches": [
+    {
+      "branch": "AKR",
+      "branch_name": "Akron",
+      "legacy_placements": 40,
+      "target_placements": 40,
+      "exceptions": 0,
+      "decision": "Ready"
+    },
+    {
+      "branch": "IND",
+      "branch_name": "Independence",
+      "legacy_placements": 60,
+      "target_placements": 60,
+      "exceptions": 0,
+      "decision": "Ready"
+    }
+  ],
+  "issues": []
+}
